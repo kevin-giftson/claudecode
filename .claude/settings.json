@@ -1,0 +1,17 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://ollama.com",
+    "ANTHROPIC_AUTH_TOKEN": "63406f23e07d4da09ba206e76446f977.Oo8bBTidcye3ON-64X_ochbR",
+    "ANTHROPIC_API_KEY": "",
+    "ANTHROPIC_MODEL": "minimax-m2.7:cloud"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(*)"
+    ],
+    "defaultMode": "dontAsk"
+  },
+  "effortLevel": "high",
+  "skipDangerousModePermissionPrompt": true,
+  "disableBypassPermissionsMode": false
+}
